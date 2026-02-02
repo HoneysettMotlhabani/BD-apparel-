@@ -1,1 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BD Apparel - Fashion & Tech Store</title>
+    
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="index.css">
+
+    </head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <i class="fas fa-tshirt"></i>
+                BD Apparel
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#discounts">Deals</a></li>
+                <li><a href="#testimonials">Reviews</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-right">
+                <div class="cart-icon" id="cartIcon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </div>
+                <button class="mobile-toggle" id="mobileToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>BD Apparel - Premium Fashion & Tech</h1>
+            <p>Over 5 years of experience bringing you the latest in fashion and technology. Quality products, secure shopping, nationwide delivery.</p>
+            <a href="#products" class="btn">Shop Now</a>
+            <a href="#contact" class="btn btn-secondary">Contact Us</a>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <div class="fa-scope">
+    <section class="categories">
+        <h2 class="section-title">Our Categories</h2>
+        <div class="category-grid">
+            <div class="category-card">
+                <i class="fas fa-mobile-alt"></i>
+                <h3>iPhones</h3>
+                <p>Premium quality iPhones with guaranteed Face ID & battery health</p>
+            </div>
+            <div class="category-card">
+                <i class="fas fa-shoe-prints"></i>
+                <h3>Sneakers</h3>
+                <p>Customizable sneakers with comfort and style for everyday wear</p>
+            </div>
+            <div class="category-card">
+                <i class="fas fa-tshirt"></i>
+                <h3>Clothing</h3>
+                <p>Trendy men's clothing with premium quality materials</p>
+            </div>
+            <div class="category-card">
+                <i class="fas fa-clock"></i>
+                <h3>Smart Watches</h3>
+                <p>Latest smart watches with advanced features and connectivity</p>
+            </div>
+        </div>
+    </section>
+    </div>
+    <!-- Products Section -->
+    <div class="fa">
+    <section class="products" id="products">
+        <h2 class="section-title">Featured Products</h2>
+        <div class="product-grid">
+            <!-- iPhone 12 Pro Max -->
+            <div class="product-card">
+                <div class="product-image"><img src=" i12.png" id="iphone"
+                width="80%"
+                >
+                    <i class="fas fa-mobile-alt" style="font-size: 4rem; color: #999;"></i>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">iPhone 12 Pro Max</h3>
+                    <div class="product-price">P8,000</div>
+                    <p class="product-description">Premium quality iPhone 12 Pro Max, slightly used, Face ID & battery health guaranteed.</p>
+                    <div class="product-options">
+                        <div class="option-group">
+                            <label>Color:</label>
+                            <select class="color-select">
+                                <option>Silver</option>
+                                <option>Graphite</option>
+                                <option>Pacific Blue</option>
+                            </select>
+                        </div>
+                        <div class="option-group">
+                            <label>Storage:</label>
+                            <select class="storage-select">
+                                <option>128GB</option>
+                                <option>256GB</option>
+                            </select>
+                        </div>
+                    </div>
+                    <button class="add-to-cart" data-product="iPhone 12 Pro Max" data-price="8000">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Custom Sneakers -->
+            <div class="product-card">
+                <div class="product-image"><img src="sn.png" id="sneaker" width="100%">
+                    <i class="fas fa-shoe-prints" style="font-size: 4rem; color: #999;"></i>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Customized Sneakers</h3>
+                    <div class="product-price">P950</div>
+                    <p class="product-description">Classic sneakers, comfortable and stylish for everyday wear.</p>
+                    <div class="product-options">
+                        <div class="option-group">
+                            <label>Size:</label>
+                            <select class="size-select">
+                                <option>UK 6</option>
+                                <option>UK 7</option>
+                                <option>UK 8</option>
+                                <option>UK 9</option>
+                                <option>UK 10</option>
+                                <option>UK 11</option>
+                                <option>UK 12</option>
+                            </select>
+                        </div>
+                        <div class="option-group">
+                            <label>Color:</label>
+                            <select class="color-select">
+                                <option>Any Color</option>
+                                <option>Black</option>
+                                <option>White</option>
+                                <option>Red</option>
+                                <option>Blue</option>
+                            </select>
+                        </div>
+                    </div>
+                    <button class="add-to-cart" data-product="Customized Sneakers" data-price="950">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Two-Piece Men's Set -->
+            <div class="product-card">
+                <div class="product-image"><img src="set2.png"id="set" width="80%">
+                    <i class="fas fa-tshirt" style="font-size: 4rem; color: #999;"></i>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Two-Piece Men's Set</h3>
+                    <div class="product-price">P400</div>
+                    <p class="product-description">Stylish and breathable two-piece outfits perfect for casual and street wear.</p>
+                    <div class="product-options">
+                        <div class="option-group">
+                            <label>Size:</label>
+                            <select class="size-select">
+                                <option>M</option>
+                                <option>L</option>
+                                <option>XL</option>
+                            </select>
+                        </div>
+                        <div class="option-group">
+                            <label>Color:</label>
+                            <select class="color-select">
+                                <option>Black</option>
+                                <option>Olive</option>
+                                <option>Grey</option>
+                            </select>
+                        </div>
+                    </div>
+                    <button class="add-to-cart" data-product="Two-Piece Men's Set" data-price="400">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Smart Watch -->
+            <div class="product-card">
+                <div class="product-image"><img src="w(1).png"id="watch" width="80%">
+                    <i class="fas fa-clock" style="font-size: 4rem; color: #999;"></i>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Smart Watch</h3>
+                    <div class="product-price">P250.00</div>
+                    <p class="product-description">Latest smart watch with fitness tracking and connectivity features.</p>
+                    <div class="product-options">
+                        <div class="option-group">
+                            <label>Color:</label>
+                            <select class="color-select">
+                                <option>Black</option>
+                                <option>Silver</option>
+                                <option>Gold</option>
+                            </select>
+                        </div>
+                        <div class="option-group">
+                            <label>Band:</label>
+                            <select class="band-select">
+                                <option>Leather</option>
+                                <option>Silicone</option>
+                                <option>Steel</option>
+                            </select>
+                        </div>
+                    </div>
+                    <button class="add-to-cart" data-product="Smart Watch" data-price="1200">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+</div>
+    <!-- Discounts Section -->
+   
+
+    <!-- Testimonials Section -->
+    
+
+    <!-- Contact Section -->
+    <div class="fa-scope">
+    <section class="contact" id="contact">
+        <h2 class="section-title">Contact Us</h2>
+        <div class="contact-container">
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fab fa-whatsapp"></i>
+                    <div>
+                        <h3>WhatsApp</h3>
+                        <p>+267 77370857</p>
+                        <p>+267 76621309</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <h3>Email</h3>
+                        <p>zamboketshidile@gmail.com</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fab fa-facebook"></i>
+                    <div>
+                        <h3>Facebook</h3>
+                        <p>BD Apparel BW</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <h3>Delivery Areas</h3>
+                        <p>Nationwide via Sprint Courier</p>
+                        <p>Self-pickup: Gaborone & Ramotswa</p>
+                    </div>
+                </div>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                </div>
+            </div>
+            <div class="contact-form">
+                <h3>Send us a Message</h3>
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone</label>
+                        <input type="tel" id="phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+  </div>
+    <!-- Payment Methods -->
+    <section class="payment-methods">
+        <h3>Payment Methods Accepted</h3>
+        <div class="payment-grid">
+           
+            <div class="payment-item">
+                <div class="payment-logo"><img src="R.jpeg" width="100%"; height="100%"></div>
+                <span>Orange Money</span>
+            </div>
+            <div class="payment-item">
+                <div class="payment-logo"><img src="fnb.webp"width="100%"></div>
+                <span>Pay2Cell</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shopping Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button class="close-cart" id="closeCart">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <!-- Cart items will be added here dynamically -->
+        </div>
+        <div class="cart-total">
+            Total: P<span id="cartTotal">0</span>
+        </div>
+        <button class="checkout-btn">Proceed to Checkout</button>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>BD Apparel</h3>
+                
+                <p>Is a fully registered business ( registered as BD'n Thuso) with over 5 years of experience in fashion and tech. We specialize in men’s clothing, trendy sneakers and iPhones. We operate mainly online, making shopping simple, fast and secure for our clients.  .</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#discounts">Deals</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <ul class="footer-links">
+                    <li>WhatsApp: +267 77370857</li>
+                    <li>Email: zamboketshidile@gmail.com</li>
+                    <li>Facebook: BD Apparel BW</li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2024 BD Apparel (BD'n Thuso). All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="index.js"></script>
+</body>
+</html>
+
+
 
